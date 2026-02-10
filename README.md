@@ -17,8 +17,8 @@ Bu uygulama, kullanıcıların ilgi alanlarına ve becerilerine göre en uygun *
 
 ### 1. Depoyu Klonlayın
 ```bash
-git clone [repository-url]
-cd kodproje
+git clone https://github.com/onder-altintas/ai-kariyer-rehberi.git
+cd ai-kariyer-rehberi
 ```
 
 ### 2. Backend Kurulumu
@@ -31,6 +31,7 @@ python -m venv venv
 source venv/bin/activate
 
 pip install -r requirements.txt
+python init_db.py    # Veritabanını oluşturur
 python seed_data.py  # Örnek verileri yükler
 python -m uvicorn main:app --reload
 ```
